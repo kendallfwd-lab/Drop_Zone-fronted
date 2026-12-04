@@ -1,0 +1,21 @@
+/* El chat IA ocupa el espacio bajo la barra superior; solo sus mensajes hacen scroll. */
+.dz-content-assistant {
+  height: calc(100dvh - 65px);
+  min-height: 0;
+  padding: 0 !important;
+  overflow: hidden;
+}
+.dz-content-assistant > .dz-page-heading { display: none; }
+.dz-content-assistant > .dz-assistant-app {
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  box-shadow: none;
+}
+.dz-chat-welcome > .dz-mascot-large { display: none; }
+@media (max-width: 760px) {
+  .dz-content-assistant { height: calc(100dvh - 58px); }
+}

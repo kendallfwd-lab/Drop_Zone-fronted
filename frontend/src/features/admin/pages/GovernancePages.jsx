@@ -1,0 +1,26 @@
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router';
+import { ShieldCheck, Send } from 'lucide-react';
+import '../styles/admin.css';
+
+const apiBase=String(import.meta.env.VITE_ADMIN_API_URL||'').replace(/\/$/,'');
+const fallbackPolicy=[
+  {title:'Datos tratados',text:'El sistema puede procesar nombre, correo, teléfono, pedidos y mensajes que la persona envía para gestionar compras y solicitudes.'},
+  {title:'Finalidad',text:'Los datos se usan para atender pedidos, soporte, reportes operativos y solicitudes de acceso, rectificación o supresión.'},
+  {title:'Proveedores',text:'Las consultas enviadas al asistente de IA se procesan mediante Google Gemini. El módulo de tipo de cambio consulta ExchangeRate-API. Las notificaciones de pedidos y solicitudes pueden enviarse con el proveedor SMTP configurado en n8n. No se deben enviar contraseñas, números de tarjeta ni datos sensibles.'},
+  {title:'Derechos',text:'Se pueden solicitar acceso, rectificación o supresión mediante el formulario. El equipo verificará identidad y documentará la resolución.'},
+];
+
+export function PrivacyPage(){
+  const [policy,setPolicy]=useState({version:'2026-11-draft',status:'Borrador para revisión antes de publicar',sections:fallbackPolicy});
+  useEffect(()=>{fetch(`${apiBase}/api/privacy/policy`).then(r=>r.ok?r.json():null).then(v=>v&&setPolicy(v)).catch(()=>{})},[]);
+  return <main className="dz-gov-page"><div className="dz-gov-card"><div className="dz-login-icon"><ShieldCheck size={21}/></div><span className="dz-login-eyebrow">DROP ZONE CR · PRIVACIDAD</span><h1>Política de privacidad</h1><p>Versión {policy.version}. Esta política describe el tratamiento de datos personales de la tienda.</p><div className="dz-gov-draft">{policy.status}</div>{policy.sections.map(section=><section key={section.title}><h2>{section.title}</h2><p>{section.text}</p></section>)}<p>Para ejercer tus derechos, completá el <Link to="/eliminar-cuenta">formulario de solicitudes de datos</Link>. También podés consultar nuestros <Link to="/terminos">términos y condiciones</Link>.</p></div></main>
+}
+
+export function TermsPage(){return <main className="dz-gov-page"><div className="dz-gov-card"><span className="dz-login-eyebrow">DROP ZONE CR · CONDICIONES</span><h1>Términos y condiciones</h1><p>Estas condiciones regulan el uso del catálogo y las herramientas de Drop Zone.</p><section><h2>Uso de la tienda</h2><p>Los pedidos quedan sujetos a disponibilidad, confirmación de precio y coordinación de entrega. El sistema debe mostrar el total calculado antes de confirmar el pedido.</p></section><section><h2>Asistente de IA</h2><p>Las respuestas de IA son sugerencias para el equipo y no ejecutan cambios automáticamente. El equipo debe revisar precios, promociones, comprobantes y respuestas antes de utilizarlos.</p></section><section><h2>Datos personales</h2><p>Al enviar un pedido se solicita aceptar la política de privacidad y estos términos. El consentimiento de mercadeo es opcional y separado.</p></section><div className="dz-gov-draft">Texto inicial para revisar y completar con condiciones comerciales, garantías y canales de contacto antes de publicar.</div><p><Link to="/privacidad">Leer política de privacidad</Link></p></div></main>}
+
+export function DataRequestPage(){
+  const [message,setMessage]=useState('');const [error,setError]=useState('');const [busy,setBusy]=useState(false);
+  const submit=async event=>{event.preventDefault();setMessage('');setError('');setBusy(true);const data=Object.fromEntries(new FormData(event.currentTarget).entries());try{const response=await fetch(`${apiBase}/api/privacy/requests`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await response.json().catch(()=>({}));if(!response.ok)throw new Error(result.message||'No se pudo registrar la solicitud.');setMessage(result.message);event.currentTarget.reset()}catch(e){setError(e.message)}finally{setBusy(false)}};
+  return <main className="dz-gov-page"><div className="dz-gov-card"><div className="dz-login-icon"><ShieldCheck size={21}/></div><span className="dz-login-eyebrow">DROP ZONE CR · TUS DATOS</span><h1>Solicitar acceso, corrección o eliminación</h1><p>Usá un correo asociado a tus compras. El equipo verificará tu identidad antes de resolver la solicitud.</p><form className="dz-gov-form" onSubmit={submit}><label>Correo electrónico<input name="email" type="email" required maxLength="190" autoComplete="email"/></label><label>Tipo de solicitud<select name="requestType" required defaultValue="deletion"><option value="access">Acceso a mis datos</option><option value="rectification">Corregir mis datos</option><option value="deletion">Eliminar mis datos</option></select></label><label>Detalle (opcional)<textarea name="details" maxLength="1000" rows="4" placeholder="Contanos qué información querés consultar o corregir."/></label>{error&&<div className="dz-login-error">{error}</div>}{message&&<div className="dz-gov-success">{message}</div>}<button className="dz-login-submit" disabled={busy}>{busy?'Enviando…':'Enviar solicitud'} <Send size={16}/></button></form><p><Link to="/privacidad">Volver a la política de privacidad</Link></p></div></main>
+}

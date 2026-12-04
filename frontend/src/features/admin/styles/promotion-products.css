@@ -1,0 +1,8 @@
+.dz-studio-controls{background:var(--card)}
+.dz-studio-products{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;max-height:260px;overflow:auto;padding:10px 2px 2px}
+.dz-studio-products button{min-height:118px;flex-direction:column;align-items:stretch;gap:7px;flex-basis:auto;padding:8px 9px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.dz-studio-products button:hover{transform:translateY(-2px);border-color:#7167ed}
+.dz-studio-products img{width:100%;height:70px;border-radius:8px;background:#f4f4f8;object-fit:contain}
+.dz-studio-products button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;font-weight:700}
+.dz-studio-products button svg{position:absolute;right:7px;top:7px;background:#fff;border-radius:50%;padding:2px;width:18px;height:18px}
+@media(max-width:560px){.dz-studio-products{grid-template-columns:repeat(2,minmax(0,1fr));max-height:230px}.dz-studio-products button{min-height:105px}.dz-studio-products img{height:58px}}

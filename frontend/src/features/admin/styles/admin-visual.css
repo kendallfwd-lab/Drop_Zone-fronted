@@ -1,0 +1,180 @@
+/* Estilo visual alineado con los mockups de Drop Zone CR. */
+.dz-admin{--ink:#171724;--muted:#737382;--line:#e6e7ee;--bg:#f7f8fb;--card:#fff;--sidebar:#fff;--soft:#f6f6fb;font-size:14px}
+.dz-main{flex:1;min-width:0}
+.dz-sidebar{width:252px;flex-basis:252px;padding:22px 14px 14px}
+.dz-sidebar-brand{gap:11px;font-size:17px;letter-spacing:-.035em;font-weight:750}
+.dz-brand-mark{width:38px;height:38px;border-radius:12px;background:#efedff;color:#6659e8;font-size:23px;letter-spacing:-.08em}
+.dz-sidebar-brand>span:last-child{line-height:1.15}
+.dz-sidebar-brand small{font-size:9px;letter-spacing:.13em;color:#8b899a}
+.dz-workspace{margin-top:21px;padding:10px 8px}
+.dz-nav-label{font-size:10px;letter-spacing:.1em;color:#9696a3;margin:22px 9px 8px}
+.dz-nav{gap:4px}
+.dz-nav button{min-height:43px;padding:0 11px;border-radius:9px;font-size:13px;font-weight:550;color:#393946}
+.dz-nav button.active{background:#efedff;color:#574be0;font-weight:680}
+.dz-nav button svg{width:18px;height:18px}
+.dz-sidebar-bottom{margin-top:auto}
+.dz-help-card{padding:13px;border-radius:11px;background:#f8f7ff;border-color:#eeecff}
+.dz-help-card b{font-size:12px}.dz-help-card p{font-size:10px;line-height:1.5}
+.dz-topbar{height:70px;padding:0 34px;background:#fff}
+.dz-breadcrumb{font-size:13px}
+.dz-top-actions{gap:11px}
+.dz-search-trigger{width:min(390px,35vw);height:39px;border-radius:9px}
+.dz-search-trigger input{font-size:12px}
+.dz-top-avatar{width:35px;height:35px;font-size:12px}
+.dz-content{max-width:1660px;padding:32px 36px 24px}
+.dz-page-heading{margin-bottom:23px}
+.dz-date-line{font-size:10px}
+.dz-page-heading h1{font-size:30px;letter-spacing:-.045em;margin:9px 0 5px}
+.dz-page-heading p,.dz-panel-heading p{font-size:13px;line-height:1.45}
+.dz-primary-btn,.dz-secondary-btn{height:40px;padding:0 14px;font-size:12px;border-radius:9px}
+.dz-kpis{gap:15px}
+.dz-kpi{min-height:145px;padding:17px 18px 14px;border-radius:13px}
+.dz-kpi-top{font-size:12px}
+.dz-kpi-icon,.dz-quick-icon{width:38px;height:38px;border-radius:11px}
+.dz-kpi-value{font-size:29px;margin:12px 0 9px}
+.dz-kpi-foot,.dz-change{font-size:11px}
+.dz-analytics-grid{grid-template-columns:minmax(0,1.55fr) minmax(310px,.95fr);gap:16px;margin-top:16px}
+.dz-panel{border-radius:13px;padding:18px}
+.dz-panel-heading h2{font-size:16px}
+.dz-panel-heading p{font-size:11px}
+.dz-revenue-total{font-size:24px}
+.dz-chart-wrap{height:190px}
+.dz-quick-list>button{padding:12px 0}
+.dz-quick-list b{font-size:12px}.dz-quick-list small{font-size:10px}
+.dz-ai-note{padding:12px;border-radius:10px}
+.dz-ai-note b{font-size:11px}.dz-ai-note small{font-size:9px}
+.dz-orders-panel{margin-top:16px}
+.dz-orders-heading h2{font-size:16px}
+.dz-table-scroll{overflow:auto}
+.dz-table-scroll table{min-width:850px}
+.dz-table-scroll th{height:43px;padding:0 12px;font-size:10px}
+.dz-table-scroll td{height:61px;padding:7px 12px;font-size:11px}
+.dz-order-id{font-size:11px;white-space:nowrap;word-break:keep-all;overflow-wrap:normal;display:inline-block}
+.dz-status{font-size:10px;padding:6px 9px;border-radius:7px}
+.dz-resource-panel .dz-table-toolbar{padding:15px 18px;min-height:67px}
+.dz-resource-panel .dz-table-toolbar b{font-size:14px}
+.dz-resource-panel .dz-table-toolbar small{font-size:11px}
+.dz-resource-panel .dz-table-scroll table{min-width:870px}
+.dz-row-actions button{font-size:10px;padding:7px 9px;border-radius:7px}
+.dz-report-metrics>div{padding:16px;border-radius:11px}
+.dz-report-metrics small{font-size:11px}.dz-report-metrics b{font-size:20px}
+.dz-product-cell{display:flex;align-items:center;gap:10px;min-width:170px}
+.dz-product-cell>span:last-child{display:flex;flex-direction:column;gap:4px}
+.dz-product-cell b{font-size:11px;font-weight:650}
+.dz-product-cell small{font-size:9px;color:var(--muted)}
+.dz-product-thumb{width:42px;height:42px;flex:none;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#f4f4f8;color:#8b82e8}
+.dz-product-thumb img{width:100%;height:100%;object-fit:contain}
+.dz-stock-state{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border-radius:999px;font-size:10px;font-weight:650;white-space:nowrap}
+.dz-stock-state:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.dz-stock-state.low{background:#fff3df;color:#b86a13}
+.dz-stock-state.healthy{background:#e8f6ee;color:#20845a}
+.dz-stock-state.unknown{background:#f0f0f3;color:#777784}
+.dz-ai-drawer{width:min(440px,calc(100vw - 28px));height:min(680px,calc(100vh - 32px));border-radius:16px}
+.dz-ai-drawer>header{padding:16px}
+.dz-ai-drawer>header b{font-size:13px}.dz-ai-drawer>header small{font-size:10px}
+.dz-ai-messages{padding:18px;gap:12px}
+.dz-ai-message{font-size:12px;padding:11px 13px}
+.dz-ai-compose{padding:13px}.dz-ai-compose textarea{font-size:12px}
+.dz-ai-privacy{font-size:9px;padding:0 14px 12px}
+.dz-page-footer{font-size:10px}
+@media(max-width:1120px){.dz-sidebar{width:230px;flex-basis:230px}.dz-content{padding:26px 24px 18px}.dz-topbar{padding:0 24px}.dz-analytics-grid{grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr)}}
+@media(max-width:850px){.dz-sidebar{width:252px;flex-basis:252px}.dz-topbar{height:64px;padding:0 18px}.dz-content{padding:23px 18px 18px}.dz-page-heading h1{font-size:26px}.dz-analytics-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.dz-topbar{height:58px;padding:0 12px}.dz-content{padding:19px 12px 14px}.dz-page-heading h1{font-size:22px}.dz-page-heading p{font-size:11px}.dz-kpi{min-height:125px;padding:11px}.dz-kpi-top{font-size:10px}.dz-kpi-value{font-size:21px}.dz-kpi-foot,.dz-change{font-size:9px}.dz-panel{padding:13px}.dz-chart-wrap{height:135px}.dz-report-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.dz-product-thumb{width:34px;height:34px}}
+
+/* Inicio de sesión: una composición editorial en escritorio y un flujo simple en móvil. */
+.dz-login-page{isolation:isolate;padding:clamp(18px,4vw,56px);background:linear-gradient(135deg,#f7f8ff 0%,#fdfdff 48%,#f2f0ff 100%)}
+.dz-login-layout{width:min(100%,1160px);min-height:min(720px,calc(100vh - 112px));display:grid;grid-template-columns:minmax(0,1.05fr) minmax(390px,.95fr);background:#fff;border:1px solid #e8e8f2;border-radius:28px;box-shadow:0 28px 90px #201d5b12;overflow:hidden;position:relative;z-index:1}
+.dz-login-intro{padding:clamp(34px,5vw,72px);display:flex;flex-direction:column;background:radial-gradient(circle at 15% 25%,#f0edff 0,transparent 34%),linear-gradient(145deg,#171a38 0%,#202151 58%,#3942a4 145%);color:#fff;position:relative;overflow:hidden}.dz-login-intro:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #b8c0ff38;border-radius:50%;right:-110px;bottom:-145px;box-shadow:0 0 0 45px #b8c0ff0a,0 0 0 90px #b8c0ff08}.dz-login-intro .dz-login-brand{color:#fff;position:relative;z-index:1}.dz-login-intro .dz-brand-mark{background:#fff;color:#3851e7;box-shadow:0 8px 18px #080a281f}.dz-login-intro .dz-login-brand small{color:#bdc4ff}
+.dz-login-intro-copy{margin:auto 0;position:relative;z-index:1}.dz-login-kicker{display:inline-flex;align-items:center;gap:7px;color:#bfc8ff;font-size:11px;font-weight:750;letter-spacing:.12em}.dz-login-intro h1{font-size:clamp(35px,4.3vw,58px);line-height:1.02;letter-spacing:-.07em;margin:20px 0 18px;max-width:510px}.dz-login-intro h1 em{font-style:normal;color:#aeb8ff}.dz-login-intro-copy>p{max-width:410px;color:#d7dbff;line-height:1.7;font-size:15px;margin:0}.dz-login-benefits{list-style:none;display:grid;gap:16px;margin:0;padding:0;position:relative;z-index:1}.dz-login-benefits li{display:flex;gap:11px;align-items:flex-start}.dz-login-benefits svg{color:#96a4ff;flex:none;margin-top:1px}.dz-login-benefits span{display:flex;flex-direction:column;gap:4px}.dz-login-benefits b{font-size:13px}.dz-login-benefits small{font-size:11px;color:#c9cffb;line-height:1.45}.dz-login-intro-footer{display:flex;align-items:center;gap:8px;color:#c6cdfc;font-size:11px;position:relative;z-index:1;margin-top:42px}.dz-login-intro-footer .dz-live-dot{background:#65d3aa;box-shadow:0 0 0 4px #65d3aa1f}
+.dz-login-card{width:auto;max-width:490px;align-self:center;justify-self:center;border:0;border-radius:0;box-shadow:none;padding:clamp(34px,5vw,64px);background:transparent}.dz-login-brand-mobile{display:none}.dz-login-card h1{font-size:clamp(27px,3vw,37px);letter-spacing:-.06em;margin-top:13px}.dz-login-copy{font-size:13px;line-height:1.55;margin-bottom:30px}.dz-login-icon{width:48px;height:48px;border-radius:15px}.dz-login-eyebrow{font-size:10px}.dz-login-form>label,.dz-password-label label{font-size:12px}.dz-login-form>input,.dz-password-input{height:48px;border-radius:10px;font-size:14px}.dz-login-form>input{padding:0 14px;margin-bottom:21px}.dz-login-form input::placeholder{font-size:13px}.dz-password-input input{padding:0 14px;font-size:14px}.dz-text-button{font-size:11px}.dz-login-submit{height:50px;border-radius:10px;font-size:14px;margin-top:23px;background:linear-gradient(135deg,#6556ea,#776ceb);box-shadow:0 12px 24px #665ce738}.dz-login-submit:hover{background:linear-gradient(135deg,#5647db,#6a5ee2)}
+.dz-demo-account{margin-top:18px;border:1px solid #e4e1ff;background:linear-gradient(135deg,#f7f6ff,#fbfbff);border-radius:12px;padding:13px 14px 12px;display:grid;grid-template-columns:1fr auto;gap:8px}.dz-demo-account>div{display:flex;align-items:center;gap:9px}.dz-demo-account>div>span:last-child{display:flex;flex-direction:column;gap:3px}.dz-demo-account b{font-size:11px;color:#2e2d45}.dz-demo-account small{font-size:10px;color:#6e6c86}.dz-demo-account-icon{width:32px;height:32px;display:grid;place-items:center;background:#e9e6ff;color:#6358df;border-radius:9px}.dz-demo-account button{align-self:center;border:1px solid #d8d3ff;background:#fff;color:#5b50d5;border-radius:7px;padding:7px 9px;font-size:10px;font-weight:700;cursor:pointer;white-space:nowrap}.dz-demo-account button:hover{background:#f0eeff}.dz-demo-account p{grid-column:1/-1;margin:0;color:#85839a;font-size:9px;line-height:1.45}.dz-demo-account code{font-size:inherit}.dz-login-security{font-size:10px;margin-top:18px;padding-top:18px}
+@media(max-width:900px){.dz-login-page{padding:22px}.dz-login-layout{grid-template-columns:1fr;max-width:570px;min-height:auto}.dz-login-intro{display:none}.dz-login-card{width:100%;max-width:none;padding:clamp(30px,7vw,52px)}.dz-login-brand-mobile{display:flex;margin-bottom:36px}.dz-login-footer{position:static;margin-top:18px;z-index:1}}
+@media(max-width:480px){.dz-login-page{display:flex;flex-direction:column;justify-content:center;padding:12px}.dz-login-layout{border-radius:20px}.dz-login-card{padding:28px 21px}.dz-login-brand-mobile{margin-bottom:28px}.dz-login-card h1{font-size:29px}.dz-login-copy{font-size:12px;margin-bottom:25px}.dz-demo-account{grid-template-columns:1fr;padding:12px}.dz-demo-account button{width:100%;min-height:36px}.dz-login-footer{font-size:8px;text-align:center}.dz-login-orb-one{right:-260px}.dz-login-orb-two{left:-290px}}
+
+/* Espaciado fluido y tablas que se convierten en fichas legibles en pantallas pequeñas. */
+.dz-admin{min-height:100dvh}
+.dz-content{width:min(100%,1660px)}
+.dz-content-assistant{width:100%;max-width:none}
+.dz-sidebar-navigation{min-height:0;flex:1;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:0 3px 12px;margin:8px -3px 0;scrollbar-width:thin;scrollbar-color:#c8c4f4 transparent}
+.dz-sidebar-navigation::-webkit-scrollbar{width:7px}.dz-sidebar-navigation::-webkit-scrollbar-thumb{background:#cbc7f0;border:2px solid transparent;border-radius:999px;background-clip:padding-box}.dz-sidebar-navigation::-webkit-scrollbar-thumb:hover{background-color:#a79fe8}
+.dz-nav-search{height:38px;flex:none;display:flex;align-items:center;gap:7px;margin:13px 6px 4px;padding:0 9px;border:1px solid #e5e4ef;border-radius:10px;background:#fafaff;color:#858397}.dz-nav-search:focus-within{border-color:#aaa2f5;box-shadow:0 0 0 3px #7167ed12;background:#fff}.dz-nav-search input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:11px}.dz-nav-search input::placeholder{color:#9694a5}.dz-nav-search button{display:grid;place-items:center;width:22px;height:22px;padding:0;border:0;border-radius:6px;background:transparent;color:#89869b;cursor:pointer}.dz-nav-search button:hover{background:#efedff;color:#665be8}.dz-nav-empty{margin:20px 10px;color:var(--muted);font-size:11px;line-height:1.5}
+@media (max-width:1180px){
+  .dz-search-trigger{width:min(310px,31vw)}
+  .dz-page-heading{gap:18px}
+  .dz-heading-actions{flex:none}
+  .dz-resource-panel .dz-table-toolbar{gap:14px}
+}
+@media (max-width:760px){
+  .dz-topbar{position:sticky;top:0}
+  .dz-breadcrumb{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .dz-top-actions{margin-left:auto}
+  .dz-content{padding:18px 14px 16px}
+  .dz-page-heading{margin-bottom:16px}
+  .dz-page-heading p{max-width:48rem}
+  .dz-heading-actions{width:100%;display:grid;grid-template-columns:1fr 1fr}
+  .dz-heading-actions button{justify-content:center;min-width:0}
+  .dz-resource-panel{padding:0;overflow:hidden}
+  .dz-resource-panel .dz-table-toolbar{align-items:stretch;flex-wrap:wrap;padding:14px}
+  .dz-resource-panel .dz-table-tools{width:100%}
+  .dz-resource-panel .dz-table-search{flex:1;height:38px;justify-content:flex-start;padding:0 10px}
+  .dz-resource-panel .dz-table-search input{display:block;width:100%;font-size:11px}
+  .dz-resource-panel .dz-filter-btn{height:38px;font-size:10px;padding:0 11px}
+  .dz-table-scroll,.dz-resource-panel .dz-table-scroll{overflow:visible}
+  .dz-table-scroll table,.dz-resource-panel .dz-table-scroll table{display:block;min-width:0;width:100%}
+  .dz-table-scroll thead{display:none}
+  .dz-table-scroll tbody{display:grid;gap:10px;padding:12px}
+  .dz-table-scroll tr{display:block;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);box-shadow:0 5px 14px #22223a06}
+  .dz-table-scroll td,.dz-table-scroll th:first-child,.dz-table-scroll td:first-child{display:grid;grid-template-columns:minmax(98px,.72fr) minmax(0,1.28fr);align-items:center;gap:10px;width:100%;min-height:38px;height:auto;padding:7px 0;border:0;white-space:normal;text-align:right}
+  .dz-table-scroll td::before{content:attr(data-label);color:var(--muted);font-size:10px;font-weight:650;text-align:left}
+  .dz-table-scroll td:last-child{border-top:1px solid var(--line);padding-top:10px;margin-top:2px}
+  .dz-table-scroll td:last-child .dz-row-actions{justify-content:flex-end}
+  .dz-orders-panel{padding:14px 0 0}
+  .dz-orders-heading{padding:0 14px 12px;align-items:flex-start}
+  .dz-orders-heading .dz-link-btn{font-size:10px;white-space:nowrap}
+  .dz-product-cell{justify-content:flex-end;text-align:right}
+  .dz-product-cell>span:last-child{align-items:flex-end}
+  .dz-page-footer{padding:16px 2px 2px;gap:9px;flex-wrap:wrap}
+  .dz-sidebar-navigation{margin-top:14px;padding-bottom:16px}
+}
+@media (max-width:420px){
+  .dz-top-actions>.dz-icon-btn,.dz-top-avatar{display:none}
+  .dz-breadcrumb{font-size:9px}
+  .dz-heading-actions{grid-template-columns:1fr}
+  .dz-page-heading h1{font-size:24px}
+  .dz-table-scroll td,.dz-table-scroll th:first-child,.dz-table-scroll td:first-child{grid-template-columns:88px minmax(0,1fr);font-size:10px}
+  .dz-table-scroll td::before{font-size:9px}
+  .dz-row-actions{flex-wrap:wrap;justify-content:flex-end}
+}
+
+/* Los listados usan todo el ancho disponible en escritorio y se adaptan sin
+   recortar columnas; en móvil se conserva el formato de fichas definido arriba. */
+@media (min-width:761px){
+  .dz-main{min-width:0;overflow-x:hidden}
+  .dz-content{width:100%;max-width:none;margin:0;padding:24px clamp(18px,2.8vw,48px) 22px}
+  .dz-content-assistant{width:100%;max-width:none}
+  .dz-panel,.dz-resource-panel,.dz-table-scroll{width:100%;min-width:0}
+  .dz-table-scroll{overflow-x:auto}
+  .dz-table-scroll table,.dz-resource-panel .dz-table-scroll table{width:100%;min-width:100%;table-layout:auto}
+  .dz-table-scroll th,.dz-table-scroll td{white-space:normal;overflow-wrap:anywhere}
+  .dz-resource-panel .dz-table-scroll th:first-child,
+  .dz-resource-panel .dz-table-scroll td:first-child{
+    width:auto;
+    min-width:180px;
+    padding-left:16px;
+    white-space:normal;
+    overflow-wrap:normal;
+    word-break:normal;
+  }
+  .dz-table-scroll th:last-child,.dz-table-scroll td:last-child{width:1%;white-space:nowrap;overflow-wrap:normal}
+  .dz-resource-panel .dz-row-actions{flex-wrap:wrap}
+}
+
+/* La cuenta local se presenta como acceso operativo, no como una demo. */
+.dz-demo-account b{font-size:0}
+
+@media(max-width:760px){
+  .dz-orders-panel .dz-table-scroll td:first-child{grid-template-columns:72px minmax(0,1fr)}
+  .dz-orders-panel .dz-table-scroll td:first-child::before{white-space:nowrap;word-break:keep-all}
+  .dz-orders-panel .dz-order-id{white-space:nowrap;word-break:keep-all}
+}
+.dz-demo-account b::after{content:"Cuenta de acceso local";font-size:11px}

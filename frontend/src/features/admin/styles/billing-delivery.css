@@ -1,0 +1,10 @@
+.dz-invoice-whatsapp-strip{position:fixed;right:24px;bottom:24px;z-index:45;display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:min(620px,calc(100vw - 32px));padding:14px 16px;border:1px solid #e8e5fb;border-radius:14px;background:#f8f7ff;color:var(--ink);box-shadow:0 16px 42px #28233a20}
+.dz-invoice-whatsapp-strip>span{display:flex;flex:1;min-width:220px;flex-direction:column;gap:4px}
+.dz-invoice-whatsapp-strip b{font-size:11px}
+.dz-invoice-whatsapp-strip small{font-size:9px;color:var(--muted)}
+.dz-invoice-whatsapp-strip button{display:inline-flex;align-items:center;gap:5px;border:1px solid #dcd8fb;border-radius:8px;background:#fff;color:#5f55d4;padding:8px 10px;font-size:10px;font-weight:650;cursor:pointer}
+.dz-invoice-whatsapp-strip button:hover{background:#efedff}
+.dz-invoice-delivery-actions{display:flex;gap:6px;flex-wrap:wrap}
+.dz-dark .dz-invoice-whatsapp-strip{background:#302d40;border-color:#403d53}
+.dz-dark .dz-invoice-whatsapp-strip button{background:#2a2a35;border-color:#4b4665;color:#b7afff}
+@media(max-width:560px){.dz-invoice-whatsapp-strip{right:12px;bottom:12px;width:calc(100vw - 24px);padding:12px}.dz-invoice-whatsapp-strip>span{min-width:100%}.dz-invoice-delivery-actions{width:100%}.dz-invoice-whatsapp-strip button{flex:1;justify-content:center}}
